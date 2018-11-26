@@ -4,6 +4,8 @@
 ### Segundo Semestre 2018
 ### Esteban Alvarado | Pablo Carmona | Tatiana Chacón | Keyner Gómez | Ashley Vásquez
 
+![home_image](         PruebaInicioSecion/image_carpooling.jpg       )
+
 # Descripción del Proyecto
 _CarpoolingTEC_ consiste en una aplicación _mobile_ que tiene como objetivo disminuir la cantidad de carros en los parqueos del Tecnológico.
 La aplicación está constituida por dos tipos de usuarios; los estudiantes que tienen vehículo y los estudiantes que no tienen vehículo. Cada usuario debe registrarse por su perfil de _Linkedln_ y debe agregar el carnet y el lugar en donde vive. Para los estudiantes que no tienen vehículo se utiliza la _StudentApp_ que permite habilitar la opción de _carpooling_ de modo que un conductor pase por él, el estudiante puede ver la puntuación general de ese conductor y así mismo puede asignarle una.
